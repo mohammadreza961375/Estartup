@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>eStartup</title>
+    <link rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.css" />
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap-icons/font/bootstrap-icons.css" />
+    <!-- لینک‌های فونت گوگل (به دلیل عدم دسترسی به اینترنت کامنت شده) -->
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&family=Kode+Mono:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    /> -->
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+
+    <!-- ==================== هدر و نوار ناوبری (Header & Navbar) ==================== -->
+    <header class="container-fluid bg-white sticky-top">
+      <nav class="navbar navbar-expand-lg bg-white">
+        <div class="container">
+          <a class="navbar-brand fs-1 fw-2" href="#">eStartup</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse nav-clr"
+            id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fw-semibold">
+              <li class="nav-item p-2">
+                <a class="nav-link" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item p-2">
+                <a class="nav-link" href="#">About</a>
+              </li>
+              <li class="nav-item p-2">
+                <a class="nav-link" href="#">Services</a>
+              </li>
+              <li class="nav-item p-2">
+                <a class="nav-link" href="#">Features</a>
+              </li>
+              <li class="nav-item p-2">
+                <a class="nav-link" href="#">Pricing</a>
+              </li>
+              <li class="nav-item dropdown p-2">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Dropdown
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Dropdown 1</a></li>
+                  <li><a class="dropdown-item" href="#">Deep Dropdown </a></li>
+                  <li><a class="dropdown-item" href="#">Dropdown 2</a></li>
+                  <li><a class="dropdown-item" href="#">Dropdown 3</a></li>
+                  <li><a class="dropdown-item" href="#">Dropdown 4</a></li>
+                </ul>
+              </li>
+              <li class="nav-item p-2"><a class="nav-link">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <!-- ==================== پایان هدر ==================== -->
+
+    <!-- ==================== بخش قهرمان (Hero Section) ==================== -->
+    <section class="container-fluid hero">
+      <div class="container mt-5">
+        <div class="row mb-5 p-5">
+          <div
+            class="col-md-6 order-2 d-flex mt-4 flex-column justify-content-center align-items-center">
+            <div class="m-5" style="width: 32rem">
+              <div class="card-body ms-5">
+                <h1 class="card-title m-3">eStartup</h1>
+                <p class="card-text m-3">
+                  Sed autem laudantium dolores. Voluptatem itaque ea consequatur
+                  eveniet. Eum quas beatae cumque eum quaerat.
+                </p>
+                <div class="d-flex justify-content-center col-sm-12">
+                  <a href="#"
+                    class="btn text-white Started rounded-pill">Get
+                    Started</a>
+                  <a href="#" class="btn Watch mx-3 rounded-pill"><i
+                      class="bi bi-play-circle"></i> Watch Video</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col">
+            <img src="./images/hero-img.png" class="img-fluid" alt="..." />
+          </div>
+        </div>
+        <div class="row">
+          <div
+            class="col-md-12 text-center d-flex flex-wrap justify-content-center mb-5">
+
+            <!-- آیکون باکس 1 -->
+            <div class="card icon-box m-3 shadow">
+              <div class="card-body d-flex flex-column justify-content-center">
+                <a href="#" class="stretched-link icon"><i
+                    class="bi bi-easel"></i></a>
+                <h5 class="card-title">Card with stretched link</h5>
+              </div>
+            </div>
+
+            <!-- آیکون باکس 2 -->
+            <div class="card icon-box m-3 shadow">
+              <div class="card-body d-flex flex-column justify-content-center">
+                <a href="#" class="stretched-link icon"><i
+                    class="bi bi-gem"></i></a>
+                <h5 class="card-title">Card with stretched link</h5>
+              </div>
+            </div>
+
+            <!-- آیکون باکس 3 -->
+            <div class="card icon-box m-3 shadow">
+              <div class="card-body d-flex flex-column justify-content-center">
+                <a href="#" class="stretched-link icon"><i
+                    class="bi bi-geo-alt"></i></a>
+                <h5 class="card-title">Card with stretched link</h5>
+              </div>
+            </div>
+
+            <!-- آیکون باکس 4 -->
+            <div class="card icon-box m-3 shadow">
+              <div class="card-body d-flex flex-column justify-content-center">
+                <a href="#" class="stretched-link icon"><i
+                    class="bi bi-command"></i></a>
+                <h5 class="card-title">Card with stretched link</h5>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== پایان بخش قهرمان ==================== -->
+
+    <!-- ==================== بخش درباره ما (About / Who We Are) ==================== -->
+    <section class="container-fluid bg-light ">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <p class="fst-normal text-uppercase fs-6">Who We Are</p>
+            <h2 class="fw-bold fs-1" style="max-width: 600px">
+              Unleashing Potential with Creative Strategy
+            </h2>
+            <p class="fst-italic fw-medium fs-6">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </p>
+            <p class="fw-medium">
+              <span><i class="bi bi-check-circle check"></i></span>Ullamco
+              laboris nisi ut aliquip ex ea commodo consequat.
+            </p>
+            <p class="fw-medium">
+              <span><i class="bi bi-check-circle check"></i></span>Duis aute
+              irure dolor in reprehenderit in voluptate velit.
+            </p>
+            <p class="fw-medium">
+              <span><i class="bi bi-check-circle check"></i></span>Ullamco
+              laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure
+              dolor in reprehenderit in voluptate trideta storacalaperda mastiro
+              dolore eu fugiat nulla pariatur.
+            </p>
+            <a href="#"
+              class="btn rounded text-white read-more"><span>Read More
+              </span><i class="bi bi-arrow-right"></i></a>
+          </div>
+          <div class="col-md-6 mt-3">
+            <div class="row">
+              <div class="col-md-6">
+                <img
+                  src="./images/about-company-1.jpg"
+                  class="img-fluid rounded"
+                  alt="..." />
+              </div>
+              <div class="col-md-6">
+                <div class="row">
+                  <div class="col-md-12 mt-4">
+                    <img
+                      src="./images/about-company-2.jpg"
+                      class="img-fluid rounded"
+                      alt="..." />
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-12 mt-4">
+                    <img
+                      src="./images/about-company-3.jpg"
+                      class="img-fluid rounded"
+                      alt="..." />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ==================== پایان بخش درباره ما ==================== -->
+
+    <!-- ==================== بخش خدمات (Services) ==================== -->
+    <section class="container-fluid bg-light p-5">
+      <div class="row">
+        <div class="col-md-12 text-center">
+          <h6
+            class="Services mt-5 badge fs-6 fw-semibold px-4 py-2 rounded-pill">
+            Services
+          </h6>
+          <h2 class="h1 fw-bold display-5">Check Our <span
+              style="color: #71c55d;">Services</span></h2>
+        </div>
+        <div class="row g-4 justify-content-center justify-content-lg-around">
+
+          <!-- سرویس 1 -->
+          <div class="col-12 col-md-6 col-lg-5">
+            <div
+              class="transfor position-relative bg-white p-4 p-lg-5 box-services w-auto rounded-4">
+              <div class="mb-3 text-start">
+                <a class="stretched-link" href="#"><i
+                    class="bi bi-activity rounded-circle icon-services text-white"></i></a>
+                <div class="card-body mt-4">
+                  <h5 class="cart my-3">Nesciunt Mete</h5>
+                  <p class="card-text">
+                    Provident nihil minus qui consequatur non omnis maiores. Eos
+                    accusantium minus dolores iure perferendis tempore et
+                    consequatur.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- سرویس 2 -->
+          <div class="col-12 col-md-6 col-lg-5">
+            <div
+              class="transfor position-relative bg-white p-4 p-lg-5 box-services rounded-4">
+              <div class="mb-3 text-start">
+                <a class="stretched-link" href="#"><i
+                    class="bi bi-broadcast rounded-circle icon-services text-white"></i></a>
+                <div class="card-body mt-4">
+                  <h5 class="card-title my-3">Eosle Commodi</h5>
+                  <p class="card-text">
+                    Ut autem aut autem non a. Sint sint sit facilis nam iusto
+                    sint. Libero corrupti neque eum hic non ut nesciunt dolorem.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- سرویس 3 -->
+          <div class="col-12 col-md-6 col-lg-5">
+            <div
+              class="transfor position-relative bg-white p-4 p-lg-5 box-services rounded-4">
+              <div class="mb-3 text-start">
+                <a class="stretched-link" href="#"><i
+                    class="bi bi-easel rounded-circle icon-services text-white"></i></a>
+                <div class="card-body mt-4">
+                  <h5 class="card-title my-3">Ledo Markt</h5>
+                  <p class="card-text">
+                    Ut excepturi voluptatem nisi sed. Quidem fuga consequatur.
+                    Minus ea aut. Vel qui id voluptas adipisci eos earum
+                    corrupti.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- سرویس 4 -->
+          <div class="col-12 col-md-6 col-lg-5">
+            <div
+              class="transfor position-relative bg-white p-4 p-lg-5 box-services rounded-4">
+              <div class="mb-3 text-start">
+                <a class="stretched-link" href="#"><i
+                    class="bi bi-bounding-box-circles rounded-circle icon-services text-white"></i></a>
+                <div class="card-body mt-4">
+                  <h5 class="card-title my-3">Asperiores Commodit</h5>
+                  <p class="card-text">
+                    Non et temporibus minus omnis sed dolor esse consequatur.
+                    Cupiditate sed error ea fuga sit provident adipisci neque.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- سرویس 5 -->
+          <div class="col-12 col-md-6 col-lg-5">
+            <div
+              class="transfor position-relative bg-white p-4 p-lg-5 box-services rounded-4">
+              <div class="mb-3 text-start">
+                <a class="stretched-link" href="#"><i
+                    class="bi bi-calendar4-week rounded-circle icon-services text-white"></i></a>
+                <div class="card-body mt-4">
+                  <h5 class="card-title my-3">Velit Doloremque</h5>
+                  <p class="card-text">
+                    Cumque et suscipit saepe. Est maiores autem enim facilis ut
+                    aut ipsam corporis aut. Sed animi at autem alias eius
+                    labore.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- سرویس 6 -->
+          <div class="col-12 col-md-6 col-lg-5">
+            <div
+              class="transfor position-relative bg-white p-4 p-lg-5 box-services rounded-4">
+              <div class="mb-3 text-start">
+                <a class="stretched-link" href="#"><i
+                    class="bi bi-chat-square-text rounded-circle icon-services text-white"></i></a>
+                <div class="card-body mt-4">
+                  <h5 class="card-title my-3">Dolori Architecto</h5>
+                  <p class="card-text">
+                    Hic molestias ea quibusdam eos. Fugiat enim doloremque aut
+                    neque non et debitis iure. Corrupti recusandae ducimus enim.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- ==================== پایان بخش خدمات ==================== -->
+
+    <!-- ==================== بخش ویژگی‌ها (Features) ==================== -->
+    <div class="container-fluid Features p-5 justify-content-center">
+      <div class="row py-4">
+        <div class="col-md-12 text-center">
+          <h6 class="Services badge fs-6 fw-2 rounded-pill px-3">Features</h6>
+          <h3 class="display- fw-bold">Check Our <span
+              style="color: #71c55d;">Features</span></h3>
+        </div>
+      </div>
+      <div class="row align-items-center pb-5">
+        <div class="col-md-6 pb-5">
+          <div class="row justify-content-evenly">
+            <div class="col-md-7">
+              <div class="ms-5 ms-auto">
+                <img
+                  class="img-fluid float-end col-sm-12"
+                  src="./images/features.svg"
+                  alt />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-5 pb-5">
+
+          <div style="grid-template-columns: 1fr 1fr"
+            class="d-grid gap-3 d-flex flex-wrap">
+            <div class="col-12">
+              <div class="card rounded-0 w-100 p-2">
+                <h5 class="card-body fw-bold">
+                  <i
+                    class="bi bi-check fs-4 p-1 stretched-link me-2 icon-features"></i>Eos
+                  aspernatur rem
+                </h5>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="card rounded-0 w-100 p-2 position-relative">
+                <h5 class="card-body fw-bold">
+                  <i
+                    class="bi bi-check fs-4 p-1 stretched-link me-2 icon-features"></i>
+                  Facilis neque ipsa
+                </h5>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="card rounded-0 w-100 p-2 position-relative">
+                <h5 class="card-body fw-bold">
+                  <i
+                    class="bi bi-check fs-4 p-1 stretched-link me-2 icon-features"></i>Volup
+                  amet volupt
+                </h5>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="card rounded-0 w-100 p-2 position-relative">
+                <h5 class="card-body fw-bold">
+                  <i
+                    class="bi bi-check fs-4 p-1 stretched-link me-2 icon-features"></i>Rerum
+                  omnis sint
+                </h5>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="card rounded-0 w-100 p-2 position-relative">
+                <h5 class="card-body fw-bold">
+                  <i
+                    class="bi bi-check fs-4 p-1 stretched-link me-2 icon-features"></i>
+                  Alias possimus
+                </h5>
+              </div>
+            </div>
+            <div class="col-12">
+              <div class="card rounded-0 w-100 p-2 position-relative">
+                <h5 class="card-body fw-bold">
+                  <i
+                    class="bi bi-check fs-4 p-1 stretched-link me-2 icon-features"></i>
+                  Repellendus molli
+                </h5>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <!-- ==================== پایان بخش ویژگی‌ها ==================== -->
+
+    <!-- ==================== بخش قیمت‌ها (Pricing) ==================== -->
+    <div class="container mt-5">
+      <div class="row text-center">
+        <div class="col-md-12 text-center">
+          <h6
+            class="Services mt-5 badge fs-6 fw-semibold px-4 py-2 rounded-pill">
+            Pricing
+          </h6>
+          <h2>Check Our <span style="color: #71c55d">Pricing</span></h2>
+        </div>
+      </div>
+      <div class="row m-5">
+
+        <!-- پلن 1: رایگان -->
+        <div class="col-md-3">
+          <div class="card my-sm-5 text-center border-0 shadow card-scale">
+            <h3 class="my-4" style="color: #20c997">Free Plan</h3>
+            <div class="my-4 fs-1 fw-bold">
+              <sup class="fs-3">$</sup>19<span
+                class="text-secondary fw-lighter fs-6"> / mo</span>
+            </div>
+            <div class="icon my-3">
+              <i class="bi bi-box" style="color: #20c997"></i>
+            </div>
+            <h6 class="fw-normal">Aida dere</h6>
+            <h6 class="my-2 fw-normal">Nec feugiat nisl</h6>
+            <h6 class="my-2 fw-normal">Nulla at volutpat dola</h6>
+            <h6
+              class="my-2 fw-normal text-decoration-line-through text-secondary">Pharetra
+              massa</h6>
+            <h6
+              class="my-2 fw-normal text-decoration-line-through text-secondary">Massa
+              ultricies mi</h6>
+            <div>
+              <a class="my-4 btn btn-buy rounded-pill w-50" href="#">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- پلن 2: استارتر -->
+        <div class="col-md-3">
+          <div
+            class="card my-sm-5 text-center border-0 shadow card-scale position-relative">
+            <h3 class="my-4" style="color: #0dcaf0">Starter Plan</h3>
+            <div class="my-4 fs-1 fw-bold">
+              <sup class="fs-3">$</sup>19<span
+                class="text-secondary fw-lighter fs-6"> / mo</span>
+            </div>
+            <div class="icon my-3">
+              <i class="bi bi-send" style="color: #0dcaf0"></i>
+            </div>
+            <h6 class="fw-normal">Aida dere</h6>
+            <h6 class="my-2 fw-normal">Nec feugiat nisl</h6>
+            <h6 class="my-2 fw-normal">Nulla at volutpat dola</h6>
+            <h6 class="my-2 fw-normal">Pharetra massa</h6>
+            <h6
+              class="my-2 fw-normal text-decoration-line-through text-secondary">Massa
+              ultricies mi</h6>
+            <div>
+              <a class="my-4 btn btn-buy rounded-pill w-50" href="#">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- پلن 3: بیزینس -->
+        <div class="col-md-3">
+          <div class="card my-sm-5 text-center border-0 shadow card-scale">
+            <h3 class="my-2 my-lg-4" style="color: #fd7e14">Business Plan</h3>
+            <div class="my-4 fs-1 fw-bold">
+              <sup class="fs-3">$</sup>29<span
+                class="text-secondary fw-lighter fs-6"> / mo</span>
+            </div>
+            <div class="icon my-3">
+              <i class="bi bi-airplane" style="color: #fd7e14"></i>
+            </div>
+            <h6 class="fw-normal">Aida dere</h6>
+            <h6 class="my-2 fw-normal">Nec feugiat nisl</h6>
+            <h6 class="my-2 fw-normal">Nulla at volutpat dola</h6>
+            <h6 class="my-2 fw-normal">Pharetra massa</h6>
+            <h6 class="my-2 fw-normal">Massa ultricies mi</h6>
+            <div>
+              <a class="my-4 btn btn-buy rounded-pill w-50" href="#">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- پلن 4: نهایی -->
+        <div class="col-md-3">
+          <div class="card my-sm-5 text-center border-0 shadow card-scale">
+            <h3 class="my-2 my-lg-4" style="color: #0d6efd">Ultimate Plan</h3>
+            <div class="my-4 fs-1 fw-bold">
+              <sup class="fs-3">$</sup>49<span
+                class="text-secondary fw-lighter fs-6"> / mo</span>
+            </div>
+            <div class="icon my-3">
+              <i class="bi bi-rocket" style="color: #0d6efd"></i>
+            </div>
+            <h6 class="fw-normal">Aida dere</h6>
+            <h6 class="my-2 fw-normal">Nec feugiat nisl</h6>
+            <h6 class="my-2 fw-normal">Nulla at volutpat dola</h6>
+            <h6 class="my-2 fw-normal">Pharetra massa</h6>
+            <h6 class="my-2 fw-normal">Massa ultricies mi</h6>
+            <div>
+              <a class="my-4 btn btn-buy rounded-pill w-50" href="#">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <!-- ==================== پایان بخش قیمت‌ها ==================== -->
+
+    <!-- ==================== بخش سوالات متداول (FAQ / Accordion) ==================== -->
+    <div class="container-fluid mt-5" style="background-color: #f1f6f1">
+      <div class="container">
+        <div class="row d-flex justify-content-center">
+          <div class="col-md-4">
+            <div class="ms-auto" style="max-width: 20rem">
+              <h2 class="mb-2">
+                <span class="fw-normal">Frequently Asked
+                </span><strong>Questions</strong>
+              </h2>
+              <p class="fw-light fs-6 lh-sm">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+                eiusmod tempor incididunt ut labore et dolore magna aliqua. Duis
+                aute irure dolor in reprehenderit
+              </p>
+            </div>
+          </div>
+          <div class="col-md-8 p-0">
+            <div class="accordion" id="accordionPanelsStayOpenExample">
+
+              <!-- سوال 1 -->
+              <div class="accordion-item mb-4">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseone">
+                    <h6 class="accordion-hover fw-bold">
+                      <span class="num">1.</span> Non consectetur a erat nam at
+                      lectus urna duis?
+                    </h6>
+                  </button>
+                </h2>
+                <div
+                  id="collapseone"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample">
+                  <div class="accordion-body">
+                    <p>
+                      Feugiat pretium nibh ipsum consequat. Tempus iaculis urna
+                      id volutpat lacus laoreet non curabitur gravida. Venenatis
+                      lectus magna fringilla urna porttitor rhoncus dolor purus
+                      non.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- سوال 2 -->
+              <div class="accordion-item mb-4">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo">
+                    <h6 class="accordion-hover fw-bold">
+                      <span class="num">2.</span> Feugiat scelerisque varius
+                      morbi enim nunc faucibus a pellentesque?
+                    </h6>
+                  </button>
+                </h2>
+                <div
+                  id="collapseTwo"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample">
+                  <div class="accordion-body">
+                    <p>
+                      Dolor sit amet consectetur adipiscing elit pellentesque
+                      habitant morbi. Id interdum velit laoreet id donec
+                      ultrices. Fringilla phasellus faucibus scelerisque
+                      eleifend donec pretium. Est pellentesque elit ullamcorper
+                      dignissim. Mauris ultrices eros in cursus turpis massa
+                      tincidunt dui.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- سوال 3 -->
+              <div class="accordion-item mb-4">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree">
+                    <h6 class="accordion-hover fw-bold">
+                      <span class="num">3.</span> Dolor sit amet consectetur
+                      adipiscing elit pellentesque?
+                    </h6>
+                  </button>
+                </h2>
+                <div
+                  id="collapseThree"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample">
+                  <div class="accordion-body">
+                    <p>
+                      Eleifend mi in nulla posuere sollicitudin aliquam ultrices
+                      sagittis orci. Faucibus pulvinar elementum integer enim.
+                      Sem nulla pharetra diam sit amet nisl suscipit. Rutrum
+                      tellus pellentesque eu tincidunt. Lectus urna duis
+                      convallis convallis tellus. Urna molestie at elementum eu
+                      facilisis sed odio morbi quis
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- سوال 4 -->
+              <div class="accordion-item mb-4">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsefour">
+                    <h6 class="accordion-hover fw-bold">
+                      <span class="num">4.</span> Ac odio tempor orci dapibus.
+                      Aliquam eleifend mi in nulla?
+                    </h6>
+                  </button>
+                </h2>
+                <div
+                  id="collapsefour"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample">
+                  <div class="accordion-body">
+                    <p>
+                      Dolor sit amet consectetur adipiscing elit pellentesque
+                      habitant morbi. Id interdum velit laoreet id donec
+                      ultrices. Fringilla phasellus faucibus scelerisque
+                      eleifend donec pretium. Est pellentesque elit ullamcorper
+                      dignissim. Mauris ultrices eros in cursus turpis massa
+                      tincidunt dui.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- سوال 5 -->
+              <div class="accordion-item mb-4">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapsefive">
+                    <h6 class="accordion-hover fw-bold">
+                      <span class="num">5.</span> Tempus quam pellentesque nec
+                      nam aliquam sem et tortor consequat?
+                    </h6>
+                  </button>
+                </h2>
+                <div
+                  id="collapsefive"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionExample">
+                  <div class="accordion-body">
+                    <p>
+                      Molestie a iaculis at erat pellentesque adipiscing
+                      commodo. Dignissim suspendisse in est ante in. Nunc vel
+                      risus commodo viverra maecenas accumsan. Sit amet nisl
+                      suscipit adipiscing bibendum est. Purus gravida quis
+                      blandit turpis cursus in
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ==================== پایان بخش سوالات متداول ==================== -->
+
+    <!-- ==================== بخش تماس با ما (Contact) ==================== -->
+    <div class="container mb-5">
+      <div class="row">
+        <div class="col-md-12 text-center my-5">
+          <h6 class="badge Services">Contact</h6>
+          <h2>
+            <span class="fs-2 fw-bolder">Need Help?</span>
+            <span class="fs-2 fw-bold" style="color: #71c55d">Contact Us</span>
+          </h2>
+        </div>
+      </div>
+      <div class="row align-items-center d-flex">
+        <div class="col-md-4">
+          <div class="row">
+            <div class="col-md-12">
+              <div class="position-relative">
+                <h6 class="fw-bold fs-5">Address</h6>
+                <p>Address A108 Adam Street, New York, NY 535022</p>
+                <a href="#"><i
+                    class="bi bi-geo-alt position-absolute rounded-circle form-icon stretched-link"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-12">
+              <div class="position-relative my-4">
+                <h6 class="fw-bold fs-5">Call Us</h6>
+                <p>+1 5589 55488 55</p>
+                <a href="#"><i
+                    class="bi bi-telephone position-absolute rounded-circle form-icon stretched-link"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-12">
+              <div class="position-relative">
+                <h6 class="fw-bold fs-5">Email Us</h6>
+                <p>info@example.com</p>
+                <a href="#"><i
+                    class="bi bi-envelope position-absolute rounded-circle form-icon stretched-link"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-8 mb-5">
+          <div class="row my-3">
+            <div class="col-md-6">
+              <div class="input-group flex-nowrap">
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Your Name" />
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="input-group flex-nowrap">
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Your Email" />
+              </div>
+            </div>
+          </div>
+          <div class="row my-3">
+            <div class="col-md-12">
+              <div class="input-group flex-nowrap">
+                <input type="text" class="form-control" placeholder="Subject" />
+              </div>
+            </div>
+          </div>
+          <div class="row my-3">
+            <div class="col-md-12">
+              <div class="mb-3">
+                <textarea
+                  class="form-control"
+                  id="exampleFormControlTextarea1"
+                  rows="3"></textarea>
+              </div>
+            </div>
+            <div class="row justify-content-center d-flex">
+              <div class="col-md-2">
+                <a class="btn rounded-pill btn-input" href="#">Send Message</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ==================== پایان بخش تماس با ما ==================== -->
+
+    <!-- ==================== فوتر (Footer) ==================== -->
+    <div class="container-fluid" style="background-color: #f1f6f1">
+      <div class="row">
+        <div class="col-md-12 text-center">
+          <div class="m-5">
+            <h6 style="font-size: 0.9rem">
+              © Copyright <span class="fw-bold">eStartup</span> All Rights
+              Reserved
+            </h6>
+          </div>
+          <div class="d-flex justify-content-center my-3">
+            <a href="#"><i class="bi bi-twitter-x footer-icons mx-1"></i></a>
+            <a href="#"><i class="bi bi-facebook footer-icons mx-1"></i></a>
+            <a href="#"><i class="bi bi-instagram footer-icons mx-1"></i></a>
+            <a href="#"><i class="bi bi-linkedin footer-icons mx-1"></i></a>
+          </div>
+          <div class="mb-5">
+            <h6 style="font-size: 0.8rem">
+              Designed by <span class="text-success">BootstrapMade</span>
+            </h6>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ==================== پایان فوتر ==================== -->
+
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+  </body>
+</html>
